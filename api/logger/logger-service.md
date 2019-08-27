@@ -43,7 +43,7 @@ registerScope(namespace: string): LogFunction
 
 ### Returns
 
-Return a simple log function which writes messages in the predefined scope. [See `LogFunction` for more details](./log-function.md).
+Return a simple log function which writes messages in the predefined scope. [See `LogFunction` for more details](log-function).
 
 ## # log()
 

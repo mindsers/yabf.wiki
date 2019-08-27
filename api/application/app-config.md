@@ -1,6 +1,6 @@
 # AppConfig (interface)
 
-Represents the configuration options for a [WebApplication](./web-application.md).
+Represents the configuration options for a [WebApplication](web-application).
 
 ```ts
 interface IAppConfig {

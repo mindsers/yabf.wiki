@@ -13,7 +13,7 @@ class WebApplication extends AbstractApplication {
 }
 ```
 
-The `WebApplication` class extends [`AbstractApplication` class](./abstract-application.md).
+The `WebApplication` class extends [`AbstractApplication` class](abstract-application).
 
 ## Description
 

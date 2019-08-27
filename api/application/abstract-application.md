@@ -16,7 +16,7 @@ abstract class AbstractApplication {
 
 ## Subclasses
 
-- [WebApplication](./web-application.md)
+- [WebApplication](web-application)
 
 ## Description
 
