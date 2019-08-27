@@ -14,15 +14,15 @@ A base controller. All controllers should inherit from this class.
 
 ## Properties
 
-- `routes`: a readonly property which returns [the routes](../router/route.md) handle by the controller
+- `routes`: a readonly property which returns [the routes](route) handle by the controller
 
 ## Methods
 
 ## # Your custom controller's actions
 
-You can implement custom controller's actions to handle requests. This *actions* will accept a [request](../http/request.md) and return a [response](../http/response.md) or any other data.
+You can implement custom controller's actions to handle requests. This *actions* will accept a [request](response) or any other data.
 
-If your custom action returns another data type, it'll be automatically wrapped in a [Response](../http/response.md) object with default values (`errorCode` set to 200).
+If your custom action returns another data type, it'll be automatically wrapped in a [Response](response) object with default values (`errorCode` set to 200).
 
 ### Examples
 
